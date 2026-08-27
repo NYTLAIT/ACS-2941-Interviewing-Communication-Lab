@@ -23,6 +23,7 @@ Clarification:
 - How long is the array?
 - What language can I work this problem on?
 - Will this ever need to account for non-integer arrays or other safeguards?
+- What happens if the array is empty?
 
 Assumptions:
 - I must modify the array but I can have extra space
@@ -37,6 +38,13 @@ then back track from there but that would take more time than:
 -if the same, pop out the next element (meaning must have for loop and store index (i))
 -when next number no longer is the same, change current number and repeat steps above
 That would be the most efficient way of doing it without any hubris and will remain O(n).
+
+Remaining time to code: 12mins
+Finished: code - true (1min left)
+
+Suggested Improvements:
+- I would test it and put in safeguards
+- I would try to see if it can be more concise
 
 ## Problem 2 ##
 
